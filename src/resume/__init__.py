@@ -1,0 +1,1 @@
+# Resume data management module

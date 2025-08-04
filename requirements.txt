@@ -1,0 +1,8 @@
+browser-use
+google-api-python-client
+google-generativeai
+python-dotenv
+pytest
+pytest-mock
+playwright
+pytest-asyncio
